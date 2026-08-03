@@ -33,7 +33,12 @@ Our architecture is designed for real-time responsiveness and scalability. The *
 
 ## 📱 Screenshots
 
-*(Screenshots of the Client App, Driver App, Restaurant App, and Admin Dashboard will be added here as development progresses.)*
+### Client App
+- **[Home Screen](https://www.figma.com/design/dn7oPlTEJCw3msfMnhm6Sb/VagaDelivery?node-id=13-1917&m=dev)**: Displays personalized greetings, featured Tunisian dishes (Couscous, Brik, Ojja), and popular restaurants like Dar El Jeld.
+- **[Order Tracking](https://www.figma.com/design/dn7oPlTEJCw3msfMnhm6Sb/VagaDelivery?node-id=11-966&m=dev)**: Real-time map interface showing the live location of the delivery driver between the restaurant and the customer.
+- **[My Cart](https://www.figma.com/design/dn7oPlTEJCw3msfMnhm6Sb/VagaDelivery?node-id=13-3300&m=dev)**: Order summary with item quantities (e.g., Couscous au poisson, Ojja Merguez), promo code input, and delivery address selection.
+
+*(Note: Click the links above to view the designs in Figma. Exported image files will be added here in the future.)*
 
 ## 🔌 API Examples
 
